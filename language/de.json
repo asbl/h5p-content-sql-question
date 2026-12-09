@@ -234,6 +234,9 @@
             },
             {
               "label": "Multiple Choice"
+            },
+            {
+              "label": "Parsons-Problem (Codezeilen)"
             }
           ]
         },
@@ -369,6 +372,64 @@
                   }
                 ]
               }
+            }
+          ]
+        },
+        {
+          "label": "Parsons-Problem",
+          "description": "Lernende bringen vermischte Codezeilen in die hier definierte Programmreihenfolge. Die Einrückung gehört zur Zeile, sofern die Einrückungs-Aufgabe nicht aktiviert ist.",
+          "fields": [
+            {
+              "label": "Codezeilen in richtiger Reihenfolge",
+              "description": "Eine Codezeile pro Eintrag, in der Reihenfolge, die als korrekt gilt. Die Einrückung innerhalb der Zeile behalten.",
+              "entity": "Zeile",
+              "field": {
+                "label": "Codezeile",
+                "fields": [
+                  {
+                    "label": "Code",
+                    "description": "Eine einzelne SQL-Zeile, einschließlich ihrer Einrückung."
+                  },
+                  {
+                    "label": "Hinweis (wird Lernenden nicht angezeigt)",
+                    "description": "Optionaler Hinweis für Lehrkräfte. Er wird in der Aufgabe nicht angezeigt."
+                  },
+                  {
+                    "label": "Austauschbarer Block",
+                    "description": "Zeilen mit derselben Bezeichnung dürfen in beliebiger Reihenfolge erscheinen; der Block behält seine Position bei. Der Aufgaben-Assistent trägt die Bezeichnung für austauschbare Zeilen ein. Leer lassen, wenn die Reihenfolge zählt."
+                  },
+                  {
+                    "label": "Fest vorgegebene Zeile",
+                    "description": "Heftet die Zeile an ihrer Position fest: Sie bleibt immer im Programm, kann nicht verschoben werden und keine andere Zeile darf sie überkreuzen. Sinnvoll als Gerüst."
+                  }
+                ]
+              }
+            },
+            {
+              "label": "Distraktoren",
+              "description": "Zusätzliche Zeilen, die plausibel aussehen, aber nicht zum Programm gehören. Sie starten im Vorrat und müssen dort bleiben.",
+              "entity": "Distraktor",
+              "field": {
+                "label": "Distraktor",
+                "fields": [
+                  {
+                    "label": "Code",
+                    "description": "Eine einzelne SQL-Zeile, die plausibel aussieht, aber nicht zum Programm gehört."
+                  },
+                  {
+                    "label": "Hinweis (wird Lernenden nicht angezeigt)",
+                    "description": "Optionaler Hinweis für Lehrkräfte. Er wird in der Aufgabe nicht angezeigt."
+                  }
+                ]
+              }
+            },
+            {
+              "label": "Einrückung durch Lernende festlegen",
+              "description": "Wenn aktiviert, werden die Zeilen ohne Einrückung angezeigt und die Lernenden müssen zusätzlich zur Position die Einrückungsstufe jeder Zeile setzen. Die Autoren-Einrückung legt die korrekten Stufen fest."
+            },
+            {
+              "label": "Erklärung nach dem Prüfen",
+              "description": "Optionale kurze Erklärung, die nach dem Prüfen der Antwort angezeigt wird, egal ob richtig oder falsch. Erkläre, warum die richtige Antwort richtig ist und welches Missverständnis die falschen Antworten verraten. Markdown wird unterstützt."
             }
           ]
         },

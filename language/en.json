@@ -234,6 +234,9 @@
             },
             {
               "label": "Multiple Choice"
+            },
+            {
+              "label": "Parsons Problem (code lines)"
             }
           ]
         },
@@ -369,6 +372,64 @@
                   }
                 ]
               }
+            }
+          ]
+        },
+        {
+          "label": "Parsons Problem",
+          "description": "Learners reorder shuffled code lines into the program defined here. Indentation is part of the line unless the indentation task is enabled.",
+          "fields": [
+            {
+              "label": "Code lines in correct order",
+              "description": "Add one code line per entry, in the order that counts as correct. Keep the indentation inside the line.",
+              "entity": "line",
+              "field": {
+                "label": "Code line",
+                "fields": [
+                  {
+                    "label": "Code",
+                    "description": "A single line of SQL, including its indentation."
+                  },
+                  {
+                    "label": "Note (not shown to learners)",
+                    "description": "Optional note for teachers. It is not displayed in the task."
+                  },
+                  {
+                    "label": "Interchangeable block",
+                    "description": "Lines with the same label may appear in any order; the block itself keeps its position. The task assistant fills the label in for interchangeable lines. Leave empty for lines whose order counts."
+                  },
+                  {
+                    "label": "Fixed line",
+                    "description": "Pins the line at its position: it always stays in the program, cannot be moved and no other line may cross it. Useful as a scaffold."
+                  }
+                ]
+              }
+            },
+            {
+              "label": "Distractors",
+              "description": "Extra lines that look plausible but do not belong to the program. They start in the unused lines area and must be left there.",
+              "entity": "distractor",
+              "field": {
+                "label": "Distractor",
+                "fields": [
+                  {
+                    "label": "Code",
+                    "description": "A single line of SQL that looks plausible but does not belong to the program."
+                  },
+                  {
+                    "label": "Note (not shown to learners)",
+                    "description": "Optional note for teachers. It is not displayed in the task."
+                  }
+                ]
+              }
+            },
+            {
+              "label": "Learners set the indentation",
+              "description": "When enabled, lines are shown without indentation and learners must set each line's indent level in addition to its position. The authored indentation defines the correct levels."
+            },
+            {
+              "label": "Explanation after checking",
+              "description": "Optional short explanation shown after the learner checks the answer, whether it was right or wrong. Say why the correct answer is correct and which misconception the wrong ones reveal. Markdown is supported."
             }
           ]
         },
